@@ -1,0 +1,26 @@
+<!doctype html>
+<html lang="es">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width,initial-scale=1">
+  <title>QR BINGOS</title>
+  <style>
+    body{font-family:Arial, sans-serif; text-align:center; padding:40px; background:#f0f0f0;}
+    #qrcode{margin-top:20px;}
+  </style>
+</head>
+<body>
+  <h1>Código QR - BINGOS</h1>
+  <div id="qrcode"></div>
+
+  <script src="https://cdn.jsdelivr.net/npm/qrcodejs@1.0.0/qrcode.min.js"></script>
+  <script>
+    new QRCode(document.getElementById("qrcode"), {
+      text: "BINGOS",
+      width: 256,
+      height: 256,
+      correctLevel: QRCode.CorrectLevel.H
+    });
+  </script>
+</body>
+</html>
